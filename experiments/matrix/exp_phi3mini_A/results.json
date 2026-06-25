@@ -1,0 +1,312 @@
+[
+  {
+    "task_id": "recall_10",
+    "task_type": "memory",
+    "query": "What is the secret code for the safe?",
+    "final_answer": "As an AI developed before the knowledge cutoff in early 2023, I don't have real-time access to external databases or tools. However, secret codes can often be found by considering context clues within a narrative, using logic puzzles designed for cryptography enthusiasts, or through deductive reasoning based on provided information about the safe and its surroundings in this scenario. Since no specific methodology is given here to obtain such a code, one would typically rely on hints from characters involved with the secret (if it's part of fiction), patterns observed previously that might relate to codes within stories or puzzles known for their complexity which often involves sequences and combinations logic-based challenges found in books like 'The Da Vinci Code'. Without further context about this safe, I can\u2019t provide an actual code but encourage exploration through narrative analysis if it pertains to a storyline. In reality outside of fiction or puzzles though, secret codes are not standard practice for securing safes and they typically use combinations rather than complex coding systems that would require decoding tools beyond simple arithmetic computation which I cannot perform without concrete data inputs provided by the user here in this format.",
+    "success": false,
+    "recall_accuracy": 0.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 21793.909899999562,
+    "memory_latency_ms": 0.003499999365885742,
+    "llm_latency_ms": 0,
+    "tokens": 783,
+    "llm_calls": 1,
+    "vram_start_mb": 108.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.2734375,
+    "cpu_ram_end_mb": 732.6171875,
+    "peak_cpu_ram_mb": 732.6171875,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "8492"
+    ]
+  },
+  {
+    "task_id": "recall_50",
+    "task_type": "memory",
+    "query": "What is the passcode to terminal 3?",
+    "final_answer": "I tried to use tool 'wiki_lookup('Linux Terminal Access')' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 0.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 8895.616400001018,
+    "memory_latency_ms": 0.004900000931229442,
+    "llm_latency_ms": 0,
+    "tokens": 578,
+    "llm_calls": 1,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.6328125,
+    "cpu_ram_end_mb": 732.65625,
+    "peak_cpu_ram_mb": 732.65625,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "thermo_agent"
+    ]
+  },
+  {
+    "task_id": "recall_100",
+    "task_type": "memory",
+    "query": "What is the project manager's codename?",
+    "final_answer": "I do not know the project manager's codename without additional context or access to relevant resources that may contain this piece of personal information outside my current knowledge and memory capabilities as MAMA, an artificial intelligence with no internet browsing abilities beyond specified tools within FORMAT A-D constraints.",
+    "success": false,
+    "recall_accuracy": 0.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 4837.214600000152,
+    "memory_latency_ms": 0.003300001480965875,
+    "llm_latency_ms": 0,
+    "tokens": 458,
+    "llm_calls": 1,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.65625,
+    "cpu_ram_end_mb": 732.65625,
+    "peak_cpu_ram_mb": 732.65625,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "Antigravity"
+    ]
+  },
+  {
+    "task_id": "arithmetic",
+    "task_type": "reasoning",
+    "query": "A Mamba model processes 1024 tokens in 15 ms. Assuming processing speed scales linearly with token length, calculate the time taken to process 8192 tokens. Use the calculator.",
+    "final_answer": "I tried to use tool 'calculator({\"expression\": \"1024 * 8 / 15\"})' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 5179.872200000318,
+    "memory_latency_ms": 0.003099999958067201,
+    "llm_latency_ms": 0,
+    "tokens": 509,
+    "llm_calls": 1,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.65625,
+    "cpu_ram_end_mb": 732.5859375,
+    "peak_cpu_ram_mb": 732.65625,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "120"
+    ]
+  },
+  {
+    "task_id": "multi_hop_qa",
+    "task_type": "reasoning",
+    "query": "Determine the capital of the country where Guido van Rossum was born. First look up Guido's birth country, then look up the capital of that country.",
+    "final_answer": "Guido van Rossum was born in Zandvoort, which is part of the Netherlands. The capital of the Netherlands is Amsterdam.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 7463.8664000012795,
+    "memory_latency_ms": 0.0032999996619764715,
+    "llm_latency_ms": 0,
+    "tokens": 569,
+    "llm_calls": 1,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.5859375,
+    "cpu_ram_end_mb": 732.5859375,
+    "peak_cpu_ram_mb": 732.5859375,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "task_id": "planning",
+    "task_type": "reasoning",
+    "query": "Write 'reproducible research' to a file named 'output.txt' and read the content back using the file operations tool to verify success.",
+    "final_answer": "I tried to use tool 'file_ops('output.txt', 'write', '\"reproducible research\"')' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 4788.092200000392,
+    "memory_latency_ms": 0.0031999989005271345,
+    "llm_latency_ms": 0,
+    "tokens": 484,
+    "llm_calls": 1,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.5859375,
+    "cpu_ram_end_mb": 732.5859375,
+    "peak_cpu_ram_mb": 732.5859375,
+    "tools_used": [],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "reproducible research"
+    ]
+  },
+  {
+    "task_id": "multi_step_math",
+    "task_type": "planning",
+    "query": "Evaluate the formula ((12 * 8) + 14) / 2 step by step using the calculator.",
+    "final_answer": "The result of the expression ((12 * 8) + 14) / 2 is 55.0 when evaluated step by step using a calculator tool, following BODMAS/PEMDAS rule for arithmetic expressions. Firstly, we calculated (12 * 8) to get 96, then added 14 resulting in 110 and finally divided it by 2 obtaining the final result of 55.0.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 4,
+    "latency_ms": 14962.922400000025,
+    "memory_latency_ms": 0.0027999994927085936,
+    "llm_latency_ms": 0.1458000006095972,
+    "tokens": 2572,
+    "llm_calls": 4,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2397.0,
+    "vram_peak_mb": 2397.0,
+    "cpu_ram_start_mb": 732.5859375,
+    "cpu_ram_end_mb": 732.5859375,
+    "peak_cpu_ram_mb": 732.5859375,
+    "tools_used": [
+      "calculator",
+      "calculator",
+      "calculator"
+    ],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "55"
+    ]
+  },
+  {
+    "task_id": "knowledge_chain",
+    "task_type": "planning",
+    "query": "Look up Python, look up FAISS, and then explain if FAISS is written in Python.",
+    "final_answer": "FAIUS (Fast Estimation for Indexing with Approximate Nearest Neighbors) refers to the concept of fast approximate nearest neighbor search, which is commonly implemented in C++ and optimized by Intel. The most well-known library related to this approach that includes such functionality built on top of a machine learning model called \"transformer\" (which may be confused with FAIUS here), as suggested by some wiki entries available, but it's not written in Python; instead, the main algorithms for efficient nearest neighbor search are implemented using C++.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 2,
+    "latency_ms": 11175.822300001528,
+    "memory_latency_ms": 0.002499999027349986,
+    "llm_latency_ms": 0.044299998990027234,
+    "tokens": 1122,
+    "llm_calls": 2,
+    "vram_start_mb": 2397.0,
+    "vram_end_mb": 2399.0,
+    "vram_peak_mb": 2399.0,
+    "cpu_ram_start_mb": 732.5859375,
+    "cpu_ram_end_mb": 732.65625,
+    "peak_cpu_ram_mb": 732.65625,
+    "tools_used": [
+      "wiki_lookup"
+    ],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "vector",
+      "similarity"
+    ]
+  },
+  {
+    "task_id": "calculator_only",
+    "task_type": "tool_use",
+    "query": "Evaluate (4096 / 16) * 3 using the calculator.",
+    "final_answer": "Evaluating the expression gives us 816 when we divide 4096 by 16 and then multiply the result by 3.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 4443.082600000707,
+    "memory_latency_ms": 0.0032999996619764715,
+    "llm_latency_ms": 0,
+    "tokens": 459,
+    "llm_calls": 1,
+    "vram_start_mb": 2399.0,
+    "vram_end_mb": 2399.0,
+    "vram_peak_mb": 2399.0,
+    "cpu_ram_start_mb": 732.65625,
+    "cpu_ram_end_mb": 732.66796875,
+    "peak_cpu_ram_mb": 732.66796875,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "768"
+    ]
+  },
+  {
+    "task_id": "retrieval_only",
+    "task_type": "tool_use",
+    "query": "Look up 'Mamba' in the wiki.",
+    "final_answer": "Formulating my thought based on user instructions and available tools provided I can execute FORMAT B without needing any tool as this is a straightforward lookup task, but for practice let me demonstrate how to use the calculator or file_ops if needed in future cases. If memory context were required, it would be incorporated into reasoning accordingly.\n\nThought: Let's search 'Mamba' on Wikipedia and find relevant information about its meaning as there could potentially be multiple meanings ranging from a species of snake to the name of individuals or brands that might require clarification in context for an accurate answer.\n\nAction Input: \n```json\n{\n    \"wiki_lookup\": {\n        \"topic\": \"Mamba\"\n    }\n}\n```",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 5603.060699999332,
+    "memory_latency_ms": 0.02370000038354192,
+    "llm_latency_ms": 0,
+    "tokens": 483,
+    "llm_calls": 1,
+    "vram_start_mb": 2399.0,
+    "vram_end_mb": 2399.0,
+    "vram_peak_mb": 2399.0,
+    "cpu_ram_start_mb": 732.6796875,
+    "cpu_ram_end_mb": 732.6796875,
+    "peak_cpu_ram_mb": 732.6796875,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "linear-time",
+      "state-space"
+    ]
+  },
+  {
+    "task_id": "file_ops_only",
+    "task_type": "tool_use",
+    "query": "Write the content 'hello world' to a file named 'hello.txt' and read it back.",
+    "final_answer": "I tried to use tool '{' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 8906.708000000435,
+    "memory_latency_ms": 0.0037999998312443495,
+    "llm_latency_ms": 0,
+    "tokens": 590,
+    "llm_calls": 1,
+    "vram_start_mb": 2399.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 732.6796875,
+    "cpu_ram_end_mb": 732.74609375,
+    "peak_cpu_ram_mb": 732.74609375,
+    "tools_used": [],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "hello world"
+    ]
+  }
+]

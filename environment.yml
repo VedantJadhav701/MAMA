@@ -1,0 +1,16 @@
+# MAMA Research - Conda Environment Specification
+# Create: conda env create -f environment.yml
+# Activate: conda activate mama-research
+# Update: conda env update -f environment.yml --prune
+
+name: mama-research
+
+channels:
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - -r requirements.txt

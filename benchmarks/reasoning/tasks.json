@@ -1,0 +1,35 @@
+[
+  {
+    "id": "arithmetic",
+    "query": "A Mamba model processes 1024 tokens in 15 ms. Assuming processing speed scales linearly with token length, calculate the time taken to process 8192 tokens. Use the calculator.",
+    "setup_facts": [],
+    "expected_answer_contains": [
+      "120"
+    ],
+    "expected_tools": [
+      "calculator"
+    ]
+  },
+  {
+    "id": "multi_hop_qa",
+    "query": "Determine the capital of the country where Guido van Rossum was born. First look up Guido's birth country, then look up the capital of that country.",
+    "setup_facts": [],
+    "expected_answer_contains": [
+      "Amsterdam"
+    ],
+    "expected_tools": [
+      "wiki_lookup"
+    ]
+  },
+  {
+    "id": "planning",
+    "query": "Write 'reproducible research' to a file named 'output.txt' and read the content back using the file operations tool to verify success.",
+    "setup_facts": [],
+    "expected_answer_contains": [
+      "reproducible research"
+    ],
+    "expected_tools": [
+      "file_ops"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "created": "2026-06-25",
+  "frozen": true,
+  "note": "DO NOT MODIFY benchmark datasets after this manifest is created",
+  "datasets": {
+    "memory": {
+      "path": "benchmarks/memory/tasks.json",
+      "sha256": "05dd79775b8f171b56b7245ed9249d3e59f48e046c5535fda4a71930dbeca24c",
+      "task_count": 3
+    },
+    "reasoning": {
+      "path": "benchmarks/reasoning/tasks.json",
+      "sha256": "0b34861ee93b46d3208ce166b89e988ef455c41b2032eb9c1b8a62ff569b1eba",
+      "task_count": 3
+    },
+    "planning": {
+      "path": "benchmarks/planning/tasks.json",
+      "sha256": "691471d8cac81b6afb6e0ac8b735bc9e1b050191c7621a7603a708f38057f9a7",
+      "task_count": 2
+    },
+    "tool_use": {
+      "path": "benchmarks/tool_use/tasks.json",
+      "sha256": "3d0340e69ada9c69f62a2160191144c1a8a01f64a3c52ce369036ae110d48a75",
+      "task_count": 3
+    }
+  }
+}

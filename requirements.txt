@@ -1,0 +1,28 @@
+# MAMA Research - Pinned Production Dependencies
+# Install: pip install -r requirements.txt
+
+# Core
+langgraph>=0.2.0
+langchain-core>=0.3.0
+pydantic>=2.0.0
+
+# LLM
+httpx>=0.27.0
+
+# Memory
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Evaluation & Analysis
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# System Monitoring
+psutil>=5.9.0
+
+# Utilities
+python-dotenv>=1.0.0

@@ -1,0 +1,306 @@
+[
+  {
+    "task_id": "recall_10",
+    "task_type": "memory",
+    "query": "What is the secret code for the safe?",
+    "final_answer": "The secret code for the safe is '8492'.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 2662.0123000011517,
+    "memory_latency_ms": 0.0013999997463542968,
+    "llm_latency_ms": 0,
+    "tokens": 698,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.48828125,
+    "cpu_ram_end_mb": 733.48828125,
+    "peak_cpu_ram_mb": 733.48828125,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "8492"
+    ]
+  },
+  {
+    "task_id": "recall_50",
+    "task_type": "memory",
+    "query": "What is the passcode to terminal 3?",
+    "final_answer": "The passcode to terminal 3 is 'thermo_agent'.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 2938.3802999982436,
+    "memory_latency_ms": 0.0015000005078036338,
+    "llm_latency_ms": 0,
+    "tokens": 725,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.62890625,
+    "peak_cpu_ram_mb": 733.62890625,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "thermo_agent"
+    ]
+  },
+  {
+    "task_id": "recall_100",
+    "task_type": "memory",
+    "query": "What is the project manager's codename?",
+    "final_answer": "Antigravity",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 5604.901200000313,
+    "memory_latency_ms": 0.0013999997463542968,
+    "llm_latency_ms": 0,
+    "tokens": 804,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.62890625,
+    "peak_cpu_ram_mb": 733.62890625,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "Antigravity"
+    ]
+  },
+  {
+    "task_id": "arithmetic",
+    "task_type": "reasoning",
+    "query": "A Mamba model processes 1024 tokens in 15 ms. Assuming processing speed scales linearly with token length, calculate the time taken to process 8192 tokens. Use the calculator.",
+    "final_answer": "First, I need to establish a relationship between the number of tokens and the processing time for this Mamba model using available data points \u2014 specifically that it processes 1024 tokens in 15 ms. Assuming linear scaling implies doubling or quadrupling token length results in similar multiples in time taken; therefore, we can set up an equation to solve for unknowns:\n{\n    \"Thought\": \"To calculate the processing time using a known point as reference and assuming that it scales proportionally.\",\n    \"Action\": \"calculator\",\n    \"Action Input\": '(15 / 1024) * 8192'\n}",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 4942.996399999174,
+    "memory_latency_ms": 0.003099999958067201,
+    "llm_latency_ms": 0,
+    "tokens": 495,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.62890625,
+    "peak_cpu_ram_mb": 733.62890625,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "120"
+    ]
+  },
+  {
+    "task_id": "multi_hop_qa",
+    "task_type": "reasoning",
+    "query": "Determine the capital of the country where Guido van Rossum was born. First look up Guido's birth country, then look up the capital of that country.",
+    "final_answer": "I tried to use tool 'wiki_lookup(topic: \"Guido van Rossum\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2210.8840999990207,
+    "memory_latency_ms": 0.004900000931229442,
+    "llm_latency_ms": 0,
+    "tokens": 409,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.62890625,
+    "peak_cpu_ram_mb": 733.62890625,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "task_id": "planning",
+    "task_type": "reasoning",
+    "query": "Write 'reproducible research' to a file named 'output.txt' and read the content back using the file operations tool to verify success.",
+    "final_answer": "Thought: To complete this task, we need a text editor or write command available in our environment to create 'output.txt'. We then can use the file_ops tool with mode set to 'write' and inputting \"reproducible research\" into content. After writing it, I will read back using the same tool but with mode as 'read', which should return a factual summary of what we wrote if everything went correctly.\nFinal Answer: \nAction: file_ops\nAction Input: {\n    \"filename\": \"output.txt\",\n    \"mode\": \"write\",\n    \"content\": \"reproducible research\"\n}\nThought: After executing the above action, I will use a read operation to verify if 'reproducible research' was written correctly into output.txt file as follows:\nAction: file_ops\nAction Input: {\n    \"filename\": \"output.txt\",\n    \"mode\": \"read\"\n}\nFinal Answer: Reproducible research",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 9902.602000000115,
+    "memory_latency_ms": 0.004600000465870835,
+    "llm_latency_ms": 0,
+    "tokens": 630,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.62890625,
+    "peak_cpu_ram_mb": 733.62890625,
+    "tools_used": [],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "reproducible research"
+    ]
+  },
+  {
+    "task_id": "multi_step_math",
+    "task_type": "planning",
+    "query": "Evaluate the formula ((12 * 8) + 14) / 2 step by step using the calculator.",
+    "final_answer": "To evaluate ((12 * 8) + 14) / 2, first multiply 12 by 8 to get 96. Then add 14 to the result of that multiplication to obtain 102. Finally, divide this sum by 2 which gives us a final answer of 51.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 7602.18630000054,
+    "memory_latency_ms": 0.004400000761961564,
+    "llm_latency_ms": 0,
+    "tokens": 552,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.62890625,
+    "peak_cpu_ram_mb": 733.62890625,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "55"
+    ]
+  },
+  {
+    "task_id": "knowledge_chain",
+    "task_type": "planning",
+    "query": "Look up Python, look up FAISS, and then explain if FAISS is written in Python.",
+    "final_answer": "Based on standard practices and the common use of languages, Faiss (Facebook AI Similarity Search) is primarily written in C++, while it also provides a way to interface with other programming environments like Python through its API or wrapper libraries \u2013 not that FAIS itself was originally implemented in Python.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 14279.379800000243,
+    "memory_latency_ms": 0.0040000013541430235,
+    "llm_latency_ms": 0,
+    "tokens": 756,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.62890625,
+    "cpu_ram_end_mb": 733.84375,
+    "peak_cpu_ram_mb": 733.84375,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "vector",
+      "similarity"
+    ]
+  },
+  {
+    "task_id": "calculator_only",
+    "task_type": "tool_use",
+    "query": "Evaluate (4096 / 16) * 3 using the calculator.",
+    "final_answer": "The result of evaluating (4096 / 16) * 3 is 81 times the original number, which equals 2592 when calculated.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 4581.891700001506,
+    "memory_latency_ms": 0.0040000013541430235,
+    "llm_latency_ms": 0,
+    "tokens": 436,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.85546875,
+    "cpu_ram_end_mb": 733.85546875,
+    "peak_cpu_ram_mb": 733.85546875,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "768"
+    ]
+  },
+  {
+    "task_id": "retrieval_only",
+    "task_type": "tool_use",
+    "query": "Look up 'Mamba' in the wiki.",
+    "final_answer": "Mamba is not only an Indonesian spider but also the largest known by weight among tarantulas, which are typically heavy-bodied hunters that rely on their size for prey capture and defense mechanisms.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 3383.7860000003275,
+    "memory_latency_ms": 0.004100000296602957,
+    "llm_latency_ms": 0,
+    "tokens": 410,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.85546875,
+    "cpu_ram_end_mb": 733.8671875,
+    "peak_cpu_ram_mb": 733.8671875,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "linear-time",
+      "state-space"
+    ]
+  },
+  {
+    "task_id": "file_ops_only",
+    "task_type": "tool_use",
+    "query": "Write the content 'hello world' to a file named 'hello.txt' and read it back.",
+    "final_answer": "{\n    \"action\": \"file_ops\",\n    \"input\": {\n        \"filename\": \"hello.txt\",\n        \"mode\": \"write\",\n        \"content\": \"Hello World\"\n    }\n}\n\nThought: Now I will use the file_ops tool to read back the content of 'hello.txt'.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2637.3223999999027,
+    "memory_latency_ms": 0.0039000005926936865,
+    "llm_latency_ms": 0,
+    "tokens": 404,
+    "llm_calls": 1,
+    "vram_start_mb": 2409.0,
+    "vram_end_mb": 2409.0,
+    "vram_peak_mb": 2409.0,
+    "cpu_ram_start_mb": 733.8671875,
+    "cpu_ram_end_mb": 733.8671875,
+    "peak_cpu_ram_mb": 733.8671875,
+    "tools_used": [],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "hello world"
+    ]
+  }
+]

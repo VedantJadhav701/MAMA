@@ -1,0 +1,26 @@
+{
+  "experiment_id": "exp_qwen253b_C",
+  "model": "qwen2.5:3b",
+  "memory_config": "C",
+  "memory_label": "ReAct + Working + Episodic",
+  "timestamp": "2026-06-25 11:56:06",
+  "metrics": {
+    "task_success_rate": 0.9090909090909091,
+    "memory_recall_accuracy": 1.0,
+    "tool_selection_accuracy": 1.0,
+    "avg_steps_per_task": 2.8181818181818183,
+    "latency": {
+      "mean_ms": 7650.749999999954,
+      "p50_ms": 5731.449099999736,
+      "p95_ms": 34265.177700000095
+    },
+    "memory_retrieval_latency": {
+      "mean_ms": 31.8020909091336,
+      "p50_ms": 31.390400000418595
+    },
+    "avg_tokens_per_task": 1591.0,
+    "avg_llm_calls": 2.8181818181818183,
+    "peak_vram_mb": 2518.0,
+    "peak_cpu_ram_mb": 803.26171875
+  }
+}

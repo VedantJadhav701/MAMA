@@ -1,0 +1,306 @@
+[
+  {
+    "task_id": "recall_10",
+    "task_type": "memory",
+    "query": "What is the secret code for the safe?",
+    "final_answer": "\"8492\"",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 1561.771900000167,
+    "memory_latency_ms": 0.4180999994787271,
+    "llm_latency_ms": 0,
+    "tokens": 536,
+    "llm_calls": 1,
+    "vram_start_mb": 2080.0,
+    "vram_end_mb": 2123.0,
+    "vram_peak_mb": 2123.0,
+    "cpu_ram_start_mb": 65.421875,
+    "cpu_ram_end_mb": 65.52734375,
+    "peak_cpu_ram_mb": 65.52734375,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "8492"
+    ]
+  },
+  {
+    "task_id": "recall_50",
+    "task_type": "memory",
+    "query": "What is the passcode to terminal 3?",
+    "final_answer": "The passcode to terminal 3 is 'thermo_agent'.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 2027.1833999995579,
+    "memory_latency_ms": 0.0017000002117129043,
+    "llm_latency_ms": 0,
+    "tokens": 548,
+    "llm_calls": 1,
+    "vram_start_mb": 2123.0,
+    "vram_end_mb": 2120.0,
+    "vram_peak_mb": 2123.0,
+    "cpu_ram_start_mb": 65.6875,
+    "cpu_ram_end_mb": 65.76171875,
+    "peak_cpu_ram_mb": 65.76171875,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "thermo_agent"
+    ]
+  },
+  {
+    "task_id": "recall_100",
+    "task_type": "memory",
+    "query": "What is the project manager's codename?",
+    "final_answer": "Antigravity",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 1397.2839999996722,
+    "memory_latency_ms": 0.0018999999156221747,
+    "llm_latency_ms": 0,
+    "tokens": 536,
+    "llm_calls": 1,
+    "vram_start_mb": 2120.0,
+    "vram_end_mb": 2076.0,
+    "vram_peak_mb": 2120.0,
+    "cpu_ram_start_mb": 65.78125,
+    "cpu_ram_end_mb": 65.81640625,
+    "peak_cpu_ram_mb": 65.81640625,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "Antigravity"
+    ]
+  },
+  {
+    "task_id": "arithmetic",
+    "task_type": "reasoning",
+    "query": "A Mamba model processes 1024 tokens in 15 ms. Assuming processing speed scales linearly with token length, calculate the time taken to process 8192 tokens. Use the calculator.",
+    "final_answer": "I tried to use tool 'calculator(expression: \"1024 * 15 / 8192\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 1896.5766999999687,
+    "memory_latency_ms": 0.0035000002753804438,
+    "llm_latency_ms": 0,
+    "tokens": 322,
+    "llm_calls": 1,
+    "vram_start_mb": 2076.0,
+    "vram_end_mb": 2053.0,
+    "vram_peak_mb": 2076.0,
+    "cpu_ram_start_mb": 65.88671875,
+    "cpu_ram_end_mb": 65.92578125,
+    "peak_cpu_ram_mb": 65.92578125,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "120"
+    ]
+  },
+  {
+    "task_id": "multi_hop_qa",
+    "task_type": "reasoning",
+    "query": "Determine the capital of the country where Guido van Rossum was born. First look up Guido's birth country, then look up the capital of that country.",
+    "final_answer": "N/A",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2023.3390000003055,
+    "memory_latency_ms": 0.0032999996619764715,
+    "llm_latency_ms": 0,
+    "tokens": 317,
+    "llm_calls": 1,
+    "vram_start_mb": 2053.0,
+    "vram_end_mb": 2103.0,
+    "vram_peak_mb": 2103.0,
+    "cpu_ram_start_mb": 66.0390625,
+    "cpu_ram_end_mb": 66.09765625,
+    "peak_cpu_ram_mb": 66.09765625,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "task_id": "planning",
+    "task_type": "reasoning",
+    "query": "Write 'reproducible research' to a file named 'output.txt' and read the content back using the file operations tool to verify success.",
+    "final_answer": "I tried to use tool 'file_ops(filename: \"output.txt\", mode: \"write\", content: \"reproducible research\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2437.455199999931,
+    "memory_latency_ms": 0.0033999995139311068,
+    "llm_latency_ms": 0,
+    "tokens": 319,
+    "llm_calls": 1,
+    "vram_start_mb": 2103.0,
+    "vram_end_mb": 2116.0,
+    "vram_peak_mb": 2116.0,
+    "cpu_ram_start_mb": 66.1015625,
+    "cpu_ram_end_mb": 66.12890625,
+    "peak_cpu_ram_mb": 66.12890625,
+    "tools_used": [],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "reproducible research"
+    ]
+  },
+  {
+    "task_id": "multi_step_math",
+    "task_type": "planning",
+    "query": "Evaluate the formula ((12 * 8) + 14) / 2 step by step using the calculator.",
+    "final_answer": "I tried to use tool 'calculator(expression: \"((12 * 8) + 14) / 2\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2540.0829999998678,
+    "memory_latency_ms": 0.0045000006139162,
+    "llm_latency_ms": 0,
+    "tokens": 310,
+    "llm_calls": 1,
+    "vram_start_mb": 2116.0,
+    "vram_end_mb": 2103.0,
+    "vram_peak_mb": 2116.0,
+    "cpu_ram_start_mb": 66.12890625,
+    "cpu_ram_end_mb": 66.15625,
+    "peak_cpu_ram_mb": 66.15625,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "55"
+    ]
+  },
+  {
+    "task_id": "knowledge_chain",
+    "task_type": "planning",
+    "query": "Look up Python, look up FAISS, and then explain if FAISS is written in Python.",
+    "final_answer": "I tried to use tool 'wiki_lookup(topic=\"Python\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2701.3262000000395,
+    "memory_latency_ms": 0.004699999408330768,
+    "llm_latency_ms": 0,
+    "tokens": 308,
+    "llm_calls": 1,
+    "vram_start_mb": 2103.0,
+    "vram_end_mb": 2112.0,
+    "vram_peak_mb": 2112.0,
+    "cpu_ram_start_mb": 66.15625,
+    "cpu_ram_end_mb": 66.16796875,
+    "peak_cpu_ram_mb": 66.16796875,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "vector",
+      "similarity"
+    ]
+  },
+  {
+    "task_id": "calculator_only",
+    "task_type": "tool_use",
+    "query": "Evaluate (4096 / 16) * 3 using the calculator.",
+    "final_answer": "I tried to use tool 'calculator(expression: \"1024 * 8\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 1934.8465000002761,
+    "memory_latency_ms": 0.0037999998312443495,
+    "llm_latency_ms": 0,
+    "tokens": 294,
+    "llm_calls": 1,
+    "vram_start_mb": 2112.0,
+    "vram_end_mb": 2111.0,
+    "vram_peak_mb": 2112.0,
+    "cpu_ram_start_mb": 66.171875,
+    "cpu_ram_end_mb": 66.18359375,
+    "peak_cpu_ram_mb": 66.18359375,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "768"
+    ]
+  },
+  {
+    "task_id": "retrieval_only",
+    "task_type": "tool_use",
+    "query": "Look up 'Mamba' in the wiki.",
+    "final_answer": "I tried to use tool 'wiki_lookup(topic=\"Mamba\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 1599.481299999752,
+    "memory_latency_ms": 0.0052999994295532815,
+    "llm_latency_ms": 0,
+    "tokens": 286,
+    "llm_calls": 1,
+    "vram_start_mb": 2111.0,
+    "vram_end_mb": 2068.0,
+    "vram_peak_mb": 2111.0,
+    "cpu_ram_start_mb": 66.203125,
+    "cpu_ram_end_mb": 66.2109375,
+    "peak_cpu_ram_mb": 66.2109375,
+    "tools_used": [],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "linear-time",
+      "state-space"
+    ]
+  },
+  {
+    "task_id": "file_ops_only",
+    "task_type": "tool_use",
+    "query": "Write the content 'hello world' to a file named 'hello.txt' and read it back.",
+    "final_answer": "I tried to use tool 'file_ops(filename: \"hello.txt\", mode: \"write\", content: \"hello world\")' but it is not available. Available tools: ['calculator', 'wiki_lookup', 'file_ops']",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 2602.7451999998448,
+    "memory_latency_ms": 0.0038999996831989847,
+    "llm_latency_ms": 0,
+    "tokens": 308,
+    "llm_calls": 1,
+    "vram_start_mb": 2067.0,
+    "vram_end_mb": 2048.0,
+    "vram_peak_mb": 2067.0,
+    "cpu_ram_start_mb": 66.2265625,
+    "cpu_ram_end_mb": 66.25390625,
+    "peak_cpu_ram_mb": 66.25390625,
+    "tools_used": [],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "hello world"
+    ]
+  }
+]

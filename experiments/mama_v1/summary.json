@@ -1,0 +1,21 @@
+{
+  "baseline": "mama_v1",
+  "timestamp": "2026-06-25 01:18:04",
+  "metrics": {
+    "task_success_rate": 0.9090909090909091,
+    "memory_recall_accuracy": 1.0,
+    "tool_selection_accuracy": 1.0,
+    "avg_steps_per_task": 2.1818181818181817,
+    "latency": {
+      "mean_ms": 4273.796845447082,
+      "p50_ms": 4134.454899991397,
+      "p95_ms": 10009.154699975625
+    },
+    "memory_retrieval_latency": {
+      "mean_ms": 0.20815454561009325,
+      "p50_ms": 0.052799994591623545
+    },
+    "avg_tokens_per_task": 942.7272727272727,
+    "peak_vram_mb": 2874.0
+  }
+}

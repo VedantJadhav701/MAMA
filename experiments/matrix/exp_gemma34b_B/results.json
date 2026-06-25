@@ -1,0 +1,264 @@
+[
+  {
+    "task_id": "recall_10",
+    "task_type": "memory",
+    "query": "What is the secret code for the safe?",
+    "final_answer": "8492",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 4798.870500000703,
+    "memory_latency_ms": 0.0016999993022182025,
+    "llm_latency_ms": 0,
+    "tokens": 603,
+    "llm_calls": 1,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 516.60546875,
+    "cpu_ram_end_mb": 516.609375,
+    "peak_cpu_ram_mb": 516.609375,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "8492"
+    ]
+  },
+  {
+    "task_id": "recall_50",
+    "task_type": "memory",
+    "query": "What is the passcode to terminal 3?",
+    "final_answer": "thermo_agent",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 4534.653100000469,
+    "memory_latency_ms": 0.001600000359758269,
+    "llm_latency_ms": 0,
+    "tokens": 616,
+    "llm_calls": 1,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 516.6171875,
+    "cpu_ram_end_mb": 433.1171875,
+    "peak_cpu_ram_mb": 516.6171875,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "thermo_agent"
+    ]
+  },
+  {
+    "task_id": "recall_100",
+    "task_type": "memory",
+    "query": "What is the project manager's codename?",
+    "final_answer": "Antigravity",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 1,
+    "latency_ms": 4545.478299999559,
+    "memory_latency_ms": 0.0015000005078036338,
+    "llm_latency_ms": 0,
+    "tokens": 619,
+    "llm_calls": 1,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 433.12890625,
+    "cpu_ram_end_mb": 433.16796875,
+    "peak_cpu_ram_mb": 433.16796875,
+    "tools_used": [],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "Antigravity"
+    ]
+  },
+  {
+    "task_id": "arithmetic",
+    "task_type": "reasoning",
+    "query": "A Mamba model processes 1024 tokens in 15 ms. Assuming processing speed scales linearly with token length, calculate the time taken to process 8192 tokens. Use the calculator.",
+    "final_answer": "120",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 0.0,
+    "steps": 1,
+    "latency_ms": 26212.46280000014,
+    "memory_latency_ms": 0.004900000021734741,
+    "llm_latency_ms": 0,
+    "tokens": 643,
+    "llm_calls": 1,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 433.25390625,
+    "cpu_ram_end_mb": 433.2578125,
+    "peak_cpu_ram_mb": 433.2578125,
+    "tools_used": [],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "120"
+    ]
+  },
+  {
+    "task_id": "multi_hop_qa",
+    "task_type": "reasoning",
+    "query": "Determine the capital of the country where Guido van Rossum was born. First look up Guido's birth country, then look up the capital of that country.",
+    "final_answer": "Amsterdam",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 3,
+    "latency_ms": 14646.127799999704,
+    "memory_latency_ms": 0.0054000001910026185,
+    "llm_latency_ms": 0.016399999367422424,
+    "tokens": 1342,
+    "llm_calls": 3,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 433.26171875,
+    "cpu_ram_end_mb": 433.296875,
+    "peak_cpu_ram_mb": 433.296875,
+    "tools_used": [
+      "wiki_lookup",
+      "wiki_lookup"
+    ],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "Amsterdam"
+    ]
+  },
+  {
+    "task_id": "planning",
+    "task_type": "reasoning",
+    "query": "Write 'reproducible research' to a file named 'output.txt' and read the content back using the file operations tool to verify success.",
+    "final_answer": "Successfully wrote 'reproducible research' to output.txt and verified the content by reading it back.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 3,
+    "latency_ms": 17926.675599999726,
+    "memory_latency_ms": 0.005500000042957254,
+    "llm_latency_ms": 3.1815000002097804,
+    "tokens": 1368,
+    "llm_calls": 3,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 433.32421875,
+    "cpu_ram_end_mb": 433.3515625,
+    "peak_cpu_ram_mb": 433.3515625,
+    "tools_used": [
+      "file_ops",
+      "file_ops"
+    ],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "reproducible research"
+    ]
+  },
+  {
+    "task_id": "multi_step_math",
+    "task_type": "planning",
+    "query": "Evaluate the formula ((12 * 8) + 14) / 2 step by step using the calculator.",
+    "final_answer": "55.0",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 4,
+    "latency_ms": 20712.731100000383,
+    "memory_latency_ms": 0.003600000127335079,
+    "llm_latency_ms": 0.1635999997233739,
+    "tokens": 1828,
+    "llm_calls": 4,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 433.4765625,
+    "cpu_ram_end_mb": 433.79296875,
+    "peak_cpu_ram_mb": 433.79296875,
+    "tools_used": [
+      "calculator",
+      "calculator",
+      "calculator"
+    ],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "55"
+    ]
+  },
+  {
+    "task_id": "retrieval_only",
+    "task_type": "tool_use",
+    "query": "Look up 'Mamba' in the wiki.",
+    "final_answer": "Mamba is a retrieval-augmented generative large language model (RAG LLM) that uses a sequence-to-sequence architecture with a high-order attention mechanism. It is designed for efficient and fast retrieval of information from large datasets, making it suitable for applications like question answering and document search.",
+    "success": false,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 2,
+    "latency_ms": 13854.05769999943,
+    "memory_latency_ms": 0.0073999999585794285,
+    "llm_latency_ms": 0.00960000033956021,
+    "tokens": 826,
+    "llm_calls": 2,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 394.640625,
+    "cpu_ram_end_mb": 394.671875,
+    "peak_cpu_ram_mb": 394.671875,
+    "tools_used": [
+      "wiki_lookup"
+    ],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "linear-time",
+      "state-space"
+    ]
+  },
+  {
+    "task_id": "file_ops_only",
+    "task_type": "tool_use",
+    "query": "Write the content 'hello world' to a file named 'hello.txt' and read it back.",
+    "final_answer": "hello world",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 3,
+    "latency_ms": 16538.730100000066,
+    "memory_latency_ms": 0.0035000002753804438,
+    "llm_latency_ms": 3.429100000175822,
+    "tokens": 1307,
+    "llm_calls": 3,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1498.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 394.6953125,
+    "cpu_ram_end_mb": 384.95703125,
+    "peak_cpu_ram_mb": 394.6953125,
+    "tools_used": [
+      "file_ops",
+      "file_ops"
+    ],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "hello world"
+    ]
+  }
+]

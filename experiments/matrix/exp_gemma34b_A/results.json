@@ -1,0 +1,156 @@
+[
+  {
+    "task_id": "recall_10",
+    "task_type": "memory",
+    "query": "What is the secret code for the safe?",
+    "final_answer": "I am unable to answer your question due to a lack of information.",
+    "success": false,
+    "recall_accuracy": 0.0,
+    "tool_accuracy": 0.0,
+    "steps": 3,
+    "latency_ms": 46296.02799999975,
+    "memory_latency_ms": 0.003099999958067201,
+    "llm_latency_ms": 0.1895000004878966,
+    "tokens": 1482,
+    "llm_calls": 3,
+    "vram_start_mb": 2488.0,
+    "vram_end_mb": 1551.0,
+    "vram_peak_mb": 2488.0,
+    "cpu_ram_start_mb": 826.93359375,
+    "cpu_ram_end_mb": 541.6015625,
+    "peak_cpu_ram_mb": 826.93359375,
+    "tools_used": [
+      "wiki_lookup",
+      "wiki_lookup"
+    ],
+    "expected_tools": [],
+    "expected_answer_contains": [
+      "8492"
+    ]
+  },
+  {
+    "task_id": "planning",
+    "task_type": "reasoning",
+    "query": "Write 'reproducible research' to a file named 'output.txt' and read the content back using the file operations tool to verify success.",
+    "final_answer": "successfully wrote to output.txt and read the content back containing \"reproducible research\"",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 3,
+    "latency_ms": 18699.98149999992,
+    "memory_latency_ms": 0.0032999996619764715,
+    "llm_latency_ms": 3.842800000711577,
+    "tokens": 1391,
+    "llm_calls": 3,
+    "vram_start_mb": 1505.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 676.625,
+    "cpu_ram_end_mb": 570.578125,
+    "peak_cpu_ram_mb": 676.625,
+    "tools_used": [
+      "file_ops",
+      "file_ops"
+    ],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "reproducible research"
+    ]
+  },
+  {
+    "task_id": "multi_step_math",
+    "task_type": "planning",
+    "query": "Evaluate the formula ((12 * 8) + 14) / 2 step by step using the calculator.",
+    "final_answer": "55.0",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 4,
+    "latency_ms": 20763.0908000001,
+    "memory_latency_ms": 0.0027999994927085936,
+    "llm_latency_ms": 0.21290000040607993,
+    "tokens": 1823,
+    "llm_calls": 4,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 570.5859375,
+    "cpu_ram_end_mb": 531.55078125,
+    "peak_cpu_ram_mb": 570.5859375,
+    "tools_used": [
+      "calculator",
+      "calculator",
+      "calculator"
+    ],
+    "expected_tools": [
+      "calculator"
+    ],
+    "expected_answer_contains": [
+      "55"
+    ]
+  },
+  {
+    "task_id": "retrieval_only",
+    "task_type": "tool_use",
+    "query": "Look up 'Mamba' in the wiki.",
+    "final_answer": "Mamba is a state-space model architecture for linear-time sequence modelling, introduced by Gu & Dao in 2023.",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 2,
+    "latency_ms": 10627.527499999815,
+    "memory_latency_ms": 0.0026999996407539584,
+    "llm_latency_ms": 0.009200000022246968,
+    "tokens": 756,
+    "llm_calls": 2,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 531.65625,
+    "cpu_ram_end_mb": 515.6640625,
+    "peak_cpu_ram_mb": 531.65625,
+    "tools_used": [
+      "wiki_lookup"
+    ],
+    "expected_tools": [
+      "wiki_lookup"
+    ],
+    "expected_answer_contains": [
+      "linear-time",
+      "state-space"
+    ]
+  },
+  {
+    "task_id": "file_ops_only",
+    "task_type": "tool_use",
+    "query": "Write the content 'hello world' to a file named 'hello.txt' and read it back.",
+    "final_answer": "hello world",
+    "success": true,
+    "recall_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "steps": 3,
+    "latency_ms": 18181.629800000337,
+    "memory_latency_ms": 0.003600000127335079,
+    "llm_latency_ms": 2.873899999940477,
+    "tokens": 1360,
+    "llm_calls": 3,
+    "vram_start_mb": 1518.0,
+    "vram_end_mb": 1518.0,
+    "vram_peak_mb": 1518.0,
+    "cpu_ram_start_mb": 515.703125,
+    "cpu_ram_end_mb": 515.71484375,
+    "peak_cpu_ram_mb": 515.71484375,
+    "tools_used": [
+      "file_ops",
+      "file_ops"
+    ],
+    "expected_tools": [
+      "file_ops"
+    ],
+    "expected_answer_contains": [
+      "hello world"
+    ]
+  }
+]

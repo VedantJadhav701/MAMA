@@ -1,0 +1,26 @@
+{
+  "experiment_id": "exp_llama323b_D",
+  "model": "llama3.2:3b",
+  "memory_config": "D",
+  "memory_label": "Full MAMA",
+  "timestamp": "2026-06-25 12:10:39",
+  "metrics": {
+    "task_success_rate": 0.5,
+    "memory_recall_accuracy": 1.0,
+    "tool_selection_accuracy": 0.2857142857142857,
+    "avg_steps_per_task": 1.4,
+    "latency": {
+      "mean_ms": 5708.694869999999,
+      "p50_ms": 3715.8644999999524,
+      "p95_ms": 23937.80229999993
+    },
+    "memory_retrieval_latency": {
+      "mean_ms": 3.216290000000299,
+      "p50_ms": 0.15239999993355013
+    },
+    "avg_tokens_per_task": 615.9,
+    "avg_llm_calls": 1.4,
+    "peak_vram_mb": 2038.0,
+    "peak_cpu_ram_mb": 159.80859375
+  }
+}

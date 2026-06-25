@@ -1,0 +1,418 @@
+{
+  "exp_qwen253b_A": {
+    "experiment_id": "exp_qwen253b_A",
+    "model": "qwen2.5:3b",
+    "memory_config": "A",
+    "memory_label": "ReAct Only",
+    "timestamp": "2026-06-25 11:53:22",
+    "metrics": {
+      "task_success_rate": 0.6363636363636364,
+      "memory_recall_accuracy": 0.0,
+      "tool_selection_accuracy": 1.0,
+      "avg_steps_per_task": 3.0,
+      "latency": {
+        "mean_ms": 6954.15448181823,
+        "p50_ms": 5439.951899999869,
+        "p95_ms": 15726.338800000121
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.003472727257758379,
+        "p50_ms": 0.0034000004234258085
+      },
+      "avg_tokens_per_task": 1286.8181818181818,
+      "avg_llm_calls": 3.0,
+      "peak_vram_mb": 2499.0,
+      "peak_cpu_ram_mb": 740.94140625
+    }
+  },
+  "exp_qwen253b_B": {
+    "experiment_id": "exp_qwen253b_B",
+    "model": "qwen2.5:3b",
+    "memory_config": "B",
+    "memory_label": "ReAct + Working",
+    "timestamp": "2026-06-25 11:54:38",
+    "metrics": {
+      "task_success_rate": 0.8181818181818182,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "avg_steps_per_task": 2.8181818181818183,
+      "latency": {
+        "mean_ms": 6755.249027272673,
+        "p50_ms": 5457.181699999637,
+        "p95_ms": 23535.131399999955
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.003599999961972406,
+        "p50_ms": 0.0038999996831989847
+      },
+      "avg_tokens_per_task": 1417.5454545454545,
+      "avg_llm_calls": 2.8181818181818183,
+      "peak_vram_mb": 2576.0,
+      "peak_cpu_ram_mb": 741.1015625
+    }
+  },
+  "exp_qwen253b_C": {
+    "experiment_id": "exp_qwen253b_C",
+    "model": "qwen2.5:3b",
+    "memory_config": "C",
+    "memory_label": "ReAct + Working + Episodic",
+    "timestamp": "2026-06-25 11:56:06",
+    "metrics": {
+      "task_success_rate": 0.9090909090909091,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "avg_steps_per_task": 2.8181818181818183,
+      "latency": {
+        "mean_ms": 7650.749999999954,
+        "p50_ms": 5731.449099999736,
+        "p95_ms": 34265.177700000095
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 31.8020909091336,
+        "p50_ms": 31.390400000418595
+      },
+      "avg_tokens_per_task": 1591.0,
+      "avg_llm_calls": 2.8181818181818183,
+      "peak_vram_mb": 2518.0,
+      "peak_cpu_ram_mb": 803.26171875
+    }
+  },
+  "exp_qwen253b_D": {
+    "experiment_id": "exp_qwen253b_D",
+    "model": "qwen2.5:3b",
+    "memory_config": "D",
+    "memory_label": "Full MAMA",
+    "timestamp": "2026-06-25 11:57:21",
+    "metrics": {
+      "task_success_rate": 1.0,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "avg_steps_per_task": 2.6363636363636362,
+      "latency": {
+        "mean_ms": 6591.253727272735,
+        "p50_ms": 5032.348200000342,
+        "p95_ms": 27732.61419999926
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.3060090909705402,
+        "p50_ms": 0.05899999996472616
+      },
+      "avg_tokens_per_task": 1362.2727272727273,
+      "avg_llm_calls": 2.6363636363636362,
+      "peak_vram_mb": 2511.0,
+      "peak_cpu_ram_mb": 833.3203125
+    }
+  },
+  "exp_gemma34b_A": {
+    "experiment_id": "exp_gemma34b_A",
+    "model": "gemma3:4b",
+    "memory_config": "A",
+    "memory_label": "ReAct Only",
+    "timestamp": "2026-06-25 12:00:15",
+    "metrics": {
+      "task_success_rate": 0.8,
+      "memory_recall_accuracy": 0.0,
+      "tool_selection_accuracy": 1.0,
+      "avg_steps_per_task": 3.0,
+      "latency": {
+        "mean_ms": 22913.651519999985,
+        "p50_ms": 18699.98149999992,
+        "p95_ms": 46296.02799999975
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.0030999997761682607,
+        "p50_ms": 0.003099999958067201
+      },
+      "avg_tokens_per_task": 1362.4,
+      "avg_llm_calls": 3.0,
+      "peak_vram_mb": 2488.0,
+      "peak_cpu_ram_mb": 826.93359375
+    }
+  },
+  "exp_gemma34b_B": {
+    "experiment_id": "exp_gemma34b_B",
+    "model": "gemma3:4b",
+    "memory_config": "B",
+    "memory_label": "ReAct + Working",
+    "timestamp": "2026-06-25 12:02:35",
+    "metrics": {
+      "task_success_rate": 0.8888888888888888,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.8333333333333334,
+      "avg_steps_per_task": 2.111111111111111,
+      "latency": {
+        "mean_ms": 13752.198555555577,
+        "p50_ms": 14646.127799999704,
+        "p95_ms": 26212.46280000014
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.0039000000874188524,
+        "p50_ms": 0.003600000127335079
+      },
+      "avg_tokens_per_task": 1016.8888888888889,
+      "avg_llm_calls": 2.111111111111111,
+      "peak_vram_mb": 1518.0,
+      "peak_cpu_ram_mb": 516.6171875
+    }
+  },
+  "exp_gemma34b_C": {
+    "experiment_id": "exp_gemma34b_C",
+    "model": "gemma3:4b",
+    "memory_config": "C",
+    "memory_label": "ReAct + Working + Episodic",
+    "timestamp": "2026-06-25 12:04:52",
+    "metrics": {
+      "task_success_rate": 1.0,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "avg_steps_per_task": 2.25,
+      "latency": {
+        "mean_ms": 12452.370437499892,
+        "p50_ms": 14100.052599999799,
+        "p95_ms": 21127.904599999965
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.3002624999908221,
+        "p50_ms": 0.05899999996472616
+      },
+      "avg_tokens_per_task": 1103.5,
+      "avg_llm_calls": 2.25,
+      "peak_vram_mb": 1525.0,
+      "peak_cpu_ram_mb": 426.2578125
+    }
+  },
+  "exp_gemma34b_D": {
+    "experiment_id": "exp_gemma34b_D",
+    "model": "gemma3:4b",
+    "memory_config": "D",
+    "memory_label": "Full MAMA",
+    "timestamp": "2026-06-25 12:07:01",
+    "metrics": {
+      "task_success_rate": 0.8888888888888888,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.8333333333333334,
+      "avg_steps_per_task": 1.8888888888888888,
+      "latency": {
+        "mean_ms": 12359.203811111203,
+        "p50_ms": 14738.6434,
+        "p95_ms": 19556.554900000265
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.44033333344689,
+        "p50_ms": 0.05049999981565634
+      },
+      "avg_tokens_per_task": 948.2222222222222,
+      "avg_llm_calls": 1.8888888888888888,
+      "peak_vram_mb": 1803.0,
+      "peak_cpu_ram_mb": 451.13671875
+    }
+  },
+  "exp_llama323b_A": {
+    "experiment_id": "exp_llama323b_A",
+    "model": "llama3.2:3b",
+    "memory_config": "A",
+    "memory_label": "ReAct Only",
+    "timestamp": "2026-06-25 12:08:21",
+    "metrics": {
+      "task_success_rate": 0.18181818181818182,
+      "memory_recall_accuracy": 0.0,
+      "tool_selection_accuracy": 0.0,
+      "avg_steps_per_task": 1.0,
+      "latency": {
+        "mean_ms": 7096.119790909226,
+        "p50_ms": 2133.250300000327,
+        "p95_ms": 43211.197900000116
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.004854545543573543,
+        "p50_ms": 0.004300000000512227
+      },
+      "avg_tokens_per_task": 318.54545454545456,
+      "avg_llm_calls": 1.0,
+      "peak_vram_mb": 2110.0,
+      "peak_cpu_ram_mb": 441.87890625
+    }
+  },
+  "exp_llama323b_B": {
+    "experiment_id": "exp_llama323b_B",
+    "model": "llama3.2:3b",
+    "memory_config": "B",
+    "memory_label": "ReAct + Working",
+    "timestamp": "2026-06-25 12:08:47",
+    "metrics": {
+      "task_success_rate": 0.45454545454545453,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "avg_steps_per_task": 1.0,
+      "latency": {
+        "mean_ms": 2065.6447636363077,
+        "p50_ms": 2023.3390000003055,
+        "p95_ms": 2701.3262000000395
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.04128181800214489,
+        "p50_ms": 0.0037999998312443495
+      },
+      "avg_tokens_per_task": 371.27272727272725,
+      "avg_llm_calls": 1.0,
+      "peak_vram_mb": 2123.0,
+      "peak_cpu_ram_mb": 66.25390625
+    }
+  },
+  "exp_llama323b_C": {
+    "experiment_id": "exp_llama323b_C",
+    "model": "llama3.2:3b",
+    "memory_config": "C",
+    "memory_label": "ReAct + Working + Episodic",
+    "timestamp": "2026-06-25 12:09:24",
+    "metrics": {
+      "task_success_rate": 0.45454545454545453,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.125,
+      "avg_steps_per_task": 1.0909090909090908,
+      "latency": {
+        "mean_ms": 3209.4075181817475,
+        "p50_ms": 2365.3145999996923,
+        "p95_ms": 9751.508399999693
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.8189090911566216,
+        "p50_ms": 0.06889999986015027
+      },
+      "avg_tokens_per_task": 453.27272727272725,
+      "avg_llm_calls": 1.0909090909090908,
+      "peak_vram_mb": 2088.0,
+      "peak_cpu_ram_mb": 128.1171875
+    }
+  },
+  "exp_llama323b_D": {
+    "experiment_id": "exp_llama323b_D",
+    "model": "llama3.2:3b",
+    "memory_config": "D",
+    "memory_label": "Full MAMA",
+    "timestamp": "2026-06-25 12:10:39",
+    "metrics": {
+      "task_success_rate": 0.5,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.2857142857142857,
+      "avg_steps_per_task": 1.4,
+      "latency": {
+        "mean_ms": 5708.694869999999,
+        "p50_ms": 3715.8644999999524,
+        "p95_ms": 23937.80229999993
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 3.216290000000299,
+        "p50_ms": 0.15239999993355013
+      },
+      "avg_tokens_per_task": 615.9,
+      "avg_llm_calls": 1.4,
+      "peak_vram_mb": 2038.0,
+      "peak_cpu_ram_mb": 159.80859375
+    }
+  },
+  "exp_phi3mini_A": {
+    "experiment_id": "exp_phi3mini_A",
+    "model": "phi3:mini",
+    "memory_config": "A",
+    "memory_label": "ReAct Only",
+    "timestamp": "2026-06-25 13:02:29",
+    "metrics": {
+      "task_success_rate": 0.2727272727272727,
+      "memory_recall_accuracy": 0.0,
+      "tool_selection_accuracy": 0.25,
+      "avg_steps_per_task": 1.3636363636363635,
+      "latency": {
+        "mean_ms": 8913.651609091341,
+        "p50_ms": 7463.8664000012795,
+        "p95_ms": 21793.909899999562
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.005218181699588472,
+        "p50_ms": 0.0032999996619764715
+      },
+      "avg_tokens_per_task": 782.4545454545455,
+      "avg_llm_calls": 1.3636363636363635,
+      "peak_vram_mb": 2409.0,
+      "peak_cpu_ram_mb": 732.74609375
+    }
+  },
+  "exp_phi3mini_B": {
+    "experiment_id": "exp_phi3mini_B",
+    "model": "phi3:mini",
+    "memory_config": "B",
+    "memory_label": "ReAct + Working",
+    "timestamp": "2026-06-25 13:03:32",
+    "metrics": {
+      "task_success_rate": 0.45454545454545453,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "avg_steps_per_task": 1.0,
+      "latency": {
+        "mean_ms": 5522.394772727322,
+        "p50_ms": 4581.891700001506,
+        "p95_ms": 14279.379800000243
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.0033909096104749055,
+        "p50_ms": 0.0040000013541430235
+      },
+      "avg_tokens_per_task": 574.4545454545455,
+      "avg_llm_calls": 1.0,
+      "peak_vram_mb": 2409.0,
+      "peak_cpu_ram_mb": 733.8671875
+    }
+  },
+  "exp_phi3mini_C": {
+    "experiment_id": "exp_phi3mini_C",
+    "model": "phi3:mini",
+    "memory_config": "C",
+    "memory_label": "ReAct + Working + Episodic",
+    "timestamp": "2026-06-25 13:04:44",
+    "metrics": {
+      "task_success_rate": 0.5454545454545454,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.125,
+      "avg_steps_per_task": 1.0909090909090908,
+      "latency": {
+        "mean_ms": 6372.302190908985,
+        "p50_ms": 5614.805200000774,
+        "p95_ms": 11993.218600000546
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.09984545414971019,
+        "p50_ms": 0.04209999860904645
+      },
+      "avg_tokens_per_task": 677.0,
+      "avg_llm_calls": 1.0909090909090908,
+      "peak_vram_mb": 2411.0,
+      "peak_cpu_ram_mb": 794.4921875
+    }
+  },
+  "exp_phi3mini_D": {
+    "experiment_id": "exp_phi3mini_D",
+    "model": "phi3:mini",
+    "memory_config": "D",
+    "memory_label": "Full MAMA",
+    "timestamp": "2026-06-25 13:05:44",
+    "metrics": {
+      "task_success_rate": 0.6363636363636364,
+      "memory_recall_accuracy": 1.0,
+      "tool_selection_accuracy": 0.125,
+      "avg_steps_per_task": 1.0909090909090908,
+      "latency": {
+        "mean_ms": 5333.910000000039,
+        "p50_ms": 4430.378400000336,
+        "p95_ms": 9000.96719999965
+      },
+      "memory_retrieval_latency": {
+        "mean_ms": 0.22530000023834873,
+        "p50_ms": 0.055300000894931145
+      },
+      "avg_tokens_per_task": 645.9090909090909,
+      "avg_llm_calls": 1.0909090909090908,
+      "peak_vram_mb": 2411.0,
+      "peak_cpu_ram_mb": 824.83203125
+    }
+  }
+}

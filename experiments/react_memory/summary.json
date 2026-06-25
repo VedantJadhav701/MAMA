@@ -1,0 +1,21 @@
+{
+  "baseline": "react_memory",
+  "timestamp": "2026-06-25 01:17:14",
+  "metrics": {
+    "task_success_rate": 0.9090909090909091,
+    "memory_recall_accuracy": 1.0,
+    "tool_selection_accuracy": 1.0,
+    "avg_steps_per_task": 2.6363636363636362,
+    "latency": {
+      "mean_ms": 5587.047509097663,
+      "p50_ms": 4635.372299992014,
+      "p95_ms": 15636.622400023043
+    },
+    "memory_retrieval_latency": {
+      "mean_ms": 0.06519091336733916,
+      "p50_ms": 0.044899992644786835
+    },
+    "avg_tokens_per_task": 1295.6363636363637,
+    "peak_vram_mb": 2856.0
+  }
+}

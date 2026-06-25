@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "total_experiments": 16,
+  "models": ["qwen2.5:3b", "gemma3:4b", "llama3.2:3b", "phi3:mini"],
+  "memory_configs": [
+    {"id": "A", "label": "ReAct Only", "working": false, "episodic": false, "semantic": false},
+    {"id": "B", "label": "ReAct + Working", "working": true, "episodic": false, "semantic": false},
+    {"id": "C", "label": "ReAct + Working + Episodic", "working": true, "episodic": true, "semantic": false},
+    {"id": "D", "label": "Full MAMA", "working": true, "episodic": true, "semantic": true}
+  ],
+  "datasets": ["memory", "reasoning", "planning", "tool_use"],
+  "metrics": [
+    "task_success_rate",
+    "memory_recall_accuracy",
+    "tool_selection_accuracy",
+    "avg_steps_per_task",
+    "latency_mean_ms",
+    "latency_p50_ms",
+    "latency_p95_ms",
+    "memory_retrieval_latency_ms",
+    "avg_tokens_per_task",
+    "avg_llm_calls",
+    "peak_vram_mb",
+    "peak_cpu_ram_mb"
+  ],
+  "seeds": {"random": 42, "numpy": 42, "torch": 42},
+  "experiments": [
+    {
+      "id": "exp_qwen25_A",
+      "model": "qwen2.5:3b",
+      "memory_config": "A",
+      "label": "qwen2.5:3b / ReAct Only",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_qwen25_B",
+      "model": "qwen2.5:3b",
+      "memory_config": "B",
+      "label": "qwen2.5:3b / ReAct + Working",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_qwen25_C",
+      "model": "qwen2.5:3b",
+      "memory_config": "C",
+      "label": "qwen2.5:3b / ReAct + Working + Episodic",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_qwen25_D",
+      "model": "qwen2.5:3b",
+      "memory_config": "D",
+      "label": "qwen2.5:3b / Full MAMA",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_gemma3_A",
+      "model": "gemma3:4b",
+      "memory_config": "A",
+      "label": "gemma3:4b / ReAct Only",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_gemma3_B",
+      "model": "gemma3:4b",
+      "memory_config": "B",
+      "label": "gemma3:4b / ReAct + Working",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_gemma3_C",
+      "model": "gemma3:4b",
+      "memory_config": "C",
+      "label": "gemma3:4b / ReAct + Working + Episodic",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_gemma3_D",
+      "model": "gemma3:4b",
+      "memory_config": "D",
+      "label": "gemma3:4b / Full MAMA",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_llama32_A",
+      "model": "llama3.2:3b",
+      "memory_config": "A",
+      "label": "llama3.2:3b / ReAct Only",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_llama32_B",
+      "model": "llama3.2:3b",
+      "memory_config": "B",
+      "label": "llama3.2:3b / ReAct + Working",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_llama32_C",
+      "model": "llama3.2:3b",
+      "memory_config": "C",
+      "label": "llama3.2:3b / ReAct + Working + Episodic",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_llama32_D",
+      "model": "llama3.2:3b",
+      "memory_config": "D",
+      "label": "llama3.2:3b / Full MAMA",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_phi3_A",
+      "model": "phi3:mini",
+      "memory_config": "A",
+      "label": "phi3:mini / ReAct Only",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_phi3_B",
+      "model": "phi3:mini",
+      "memory_config": "B",
+      "label": "phi3:mini / ReAct + Working",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_phi3_C",
+      "model": "phi3:mini",
+      "memory_config": "C",
+      "label": "phi3:mini / ReAct + Working + Episodic",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    },
+    {
+      "id": "exp_phi3_D",
+      "model": "phi3:mini",
+      "memory_config": "D",
+      "label": "phi3:mini / Full MAMA",
+      "datasets": ["memory", "reasoning", "planning", "tool_use"]
+    }
+  ]
+}

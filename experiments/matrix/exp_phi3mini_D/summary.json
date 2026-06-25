@@ -1,0 +1,26 @@
+{
+  "experiment_id": "exp_phi3mini_D",
+  "model": "phi3:mini",
+  "memory_config": "D",
+  "memory_label": "Full MAMA",
+  "timestamp": "2026-06-25 13:05:44",
+  "metrics": {
+    "task_success_rate": 0.6363636363636364,
+    "memory_recall_accuracy": 1.0,
+    "tool_selection_accuracy": 0.125,
+    "avg_steps_per_task": 1.0909090909090908,
+    "latency": {
+      "mean_ms": 5333.910000000039,
+      "p50_ms": 4430.378400000336,
+      "p95_ms": 9000.96719999965
+    },
+    "memory_retrieval_latency": {
+      "mean_ms": 0.22530000023834873,
+      "p50_ms": 0.055300000894931145
+    },
+    "avg_tokens_per_task": 645.9090909090909,
+    "avg_llm_calls": 1.0909090909090908,
+    "peak_vram_mb": 2411.0,
+    "peak_cpu_ram_mb": 824.83203125
+  }
+}

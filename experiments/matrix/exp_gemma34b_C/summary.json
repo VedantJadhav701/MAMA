@@ -1,0 +1,26 @@
+{
+  "experiment_id": "exp_gemma34b_C",
+  "model": "gemma3:4b",
+  "memory_config": "C",
+  "memory_label": "ReAct + Working + Episodic",
+  "timestamp": "2026-06-25 12:04:52",
+  "metrics": {
+    "task_success_rate": 1.0,
+    "memory_recall_accuracy": 1.0,
+    "tool_selection_accuracy": 1.0,
+    "avg_steps_per_task": 2.25,
+    "latency": {
+      "mean_ms": 12452.370437499892,
+      "p50_ms": 14100.052599999799,
+      "p95_ms": 21127.904599999965
+    },
+    "memory_retrieval_latency": {
+      "mean_ms": 0.3002624999908221,
+      "p50_ms": 0.05899999996472616
+    },
+    "avg_tokens_per_task": 1103.5,
+    "avg_llm_calls": 2.25,
+    "peak_vram_mb": 1525.0,
+    "peak_cpu_ram_mb": 426.2578125
+  }
+}

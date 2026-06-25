@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data & Indices
+data/indices/*.index
+data/indices/*.faiss
+data/indices/*.npy
+data/indices/*.meta.json
+
+# Experiments (keep structure, ignore outputs)
+experiments/*/results/
+experiments/*/checkpoints/
+experiments/*/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Cache & Temporary files
+.embedding_cache/
+experiments/.embedding_cache/
+.pytest_cache/
+

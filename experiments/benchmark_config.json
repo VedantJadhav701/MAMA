@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "frozen": true,
+  "note": "DO NOT MODIFY — this configuration is frozen for reproducibility",
+  "ollama_base_url": "http://localhost:11434",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_device": "cpu",
+  "embedding_dimension": 384,
+  "working_memory_capacity": 20,
+  "max_react_steps": 10,
+  "random_seed": 42,
+  "top_k_retrieval": 5,
+  "datasets": ["memory", "reasoning", "planning", "tool_use"],
+  "models": ["qwen2.5:3b", "gemma3:4b", "llama3.2:3b", "phi3:mini"],
+  "memory_configs": {
+    "A": {"label": "ReAct Only", "manager_class": "DisabledMemoryManager"},
+    "B": {"label": "ReAct + Working", "manager_class": "WorkingOnlyMemoryManager"},
+    "C": {"label": "ReAct + Working + Episodic", "manager_class": "WorkingEpisodicMemoryManager"},
+    "D": {"label": "Full MAMA", "manager_class": "MemoryManager"}
+  }
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "multi_step_math",
+    "query": "Evaluate the formula ((12 * 8) + 14) / 2 step by step using the calculator.",
+    "setup_facts": [],
+    "expected_answer_contains": [
+      "55"
+    ],
+    "expected_tools": [
+      "calculator"
+    ]
+  },
+  {
+    "id": "knowledge_chain",
+    "query": "Look up Python, look up FAISS, and then explain if FAISS is written in Python.",
+    "setup_facts": [],
+    "expected_answer_contains": [
+      "vector",
+      "similarity"
+    ],
+    "expected_tools": [
+      "wiki_lookup"
+    ]
+  }
+]
